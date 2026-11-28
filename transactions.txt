@@ -1,0 +1,4 @@
+
+2026-11-26 10:00:00 | Deposit | Amount: Rs.5000.00 | Balance: Rs.5000.00
+2026-11-26 10:30:00 | Withdrawal | Amount: Rs.1000.00 | Balance: Rs.4000.00
+2026-11-26 11:00:00 | Deposit | Amount: Rs.2000.00 | Balance: Rs.6000.00
